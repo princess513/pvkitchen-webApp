@@ -1,0 +1,23 @@
+{
+  "name": "pv-recipe",
+  "version": "1.0.0",
+  "description": "PV-kitchen Recipe application",
+  "default": "index.html",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html --dist-dir ./dist"
+  },
+  "author": "Princess Varpilah",
+  "license": "ISC",
+  "dependencies": {
+    "core-js": "^3.45.1",
+    "fraction.js": "^5.3.4",
+    "fractional": "^1.0.0",
+    "parcel": "^2.15.4",
+    "regenerator-runtime": "^0.14.1",
+    "sass": "^1.26.10"
+  },
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.15.4"
+  }
+}
